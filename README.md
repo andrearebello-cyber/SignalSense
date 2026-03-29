@@ -154,10 +154,6 @@ SignalSense/
 │   └── supabase_client.py      # Client singleton
 ├── utils/
 │   └── config.py               # Central configuration
-├── docs/
-│   ├── architecture.md         # System architecture document
-│   ├── impact_model.md         # Quantified business impact
-│   └── pitch_script.md         # 3-minute video script
 ├── supabase_schema.sql         # Database migration script
 ├── requirements.txt            # Python dependencies
 ├── .env.example                # Environment template
